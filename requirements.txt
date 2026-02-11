@@ -1,0 +1,15 @@
+python-dotenv
+
+autogen-agentchat
+autogen-core
+autogen-ext
+
+openai
+
+tokenizers
+transformers
+sentencepiece
+jinja2
+tqdm
+tiktoken
+google-generativeai
