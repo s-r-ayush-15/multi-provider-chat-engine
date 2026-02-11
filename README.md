@@ -91,15 +91,6 @@ Lists all required Python dependencies.
 
 ---
 
-## ⚙️ Installation
-
-### 1. Clone Repository
-
-```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-
-
 🧠 Context Management
 
 The system manages long conversations using:
